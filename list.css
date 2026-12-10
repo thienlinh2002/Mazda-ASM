@@ -1,0 +1,84 @@
+
+.list {
+    margin-bottom: 150px;
+    padding: 10px 5%;
+}
+
+.list-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.list-heading h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #242424;
+    margin-bottom: 15px;
+}
+
+
+.list-heading p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    color: #777;
+    letter-spacing: 0.5px;
+}
+
+/* container */
+.list-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* the */
+.list-item {
+    overflow: hidden;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.list-item a {
+    display: block;
+    position: relative;
+}
+
+.list-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.image-text {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    white-space: nowrap;
+
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* hover */
+.list-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.list-item:hover img {
+    transform: scale(1.04);
+}

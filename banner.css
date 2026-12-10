@@ -1,0 +1,107 @@
+/* BANNER */
+
+.banner {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+
+.banner input {
+    display: none;
+}
+
+/* Slides */
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+}
+
+/* Show selected banner */
+#pick1:checked ~ #slide1,
+#pick2:checked ~ #slide2,
+#pick3:checked ~ #slide3,
+#pick4:checked ~ #slide4 {
+    display: block;
+}
+
+/* Nut chinh huong */
+.navigation {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+.navigation label {
+    display: block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.navigation label:hover {
+    background: white;
+}
+
+/* Nut hoat dong */
+#pick1:checked ~ .navigation label:nth-child(1),
+#pick2:checked ~ .navigation label:nth-child(2),
+#pick3:checked ~ .navigation label:nth-child(3),
+#pick4:checked ~ .navigation label:nth-child(4) {
+    background: white;
+    border-color: white;
+    transform: scale(1.2);
+}
+
+/* Dot hoat dong */
+body:has(#slide1:target) .navigation a[href="#slide1"],
+body:has(#slide2:target) .navigation a[href="#slide2"],
+body:has(#slide3:target) .navigation a[href="#slide3"],
+body:has(#slide4:target) .navigation a[href="#slide4"] {
+    background: white;
+    border-color: white;
+    transform: scale(1.2);
+}
+
+
+/* Arrows */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    background: rgba(0,0,0,0.4);
+    padding: 15px;
+    text-decoration: none;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.prev {
+    left: 20px;
+}
+
+.next {
+    right: 20px;
+}
+
+.prev:hover, .next:hover {
+    background: rgba(0,0,0,0.8);
+}

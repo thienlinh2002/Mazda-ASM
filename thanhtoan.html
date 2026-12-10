@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thanh toán | Mazda</title>
+
+    <link rel="stylesheet" href="head_foot.css">
+    <link rel="stylesheet" href="thanhtoan.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+   
+
+
+    <!-- TIEU DE TRANG -->
+    <section class="dau-trang-thanh-toan">
+        <div class="nen-toi"></div>
+
+        <div class="chu-dau-trang">
+            <span>MAZDA VIETNAM</span>
+            <h1>THANH TOÁN</h1>
+            <p>Hoàn tất thông tin để tiếp tục đơn hàng của bạn.</p>
+        </div>
+    </section>
+
+
+    <!-- THANH DIEU HUONG -->
+    <div class="duong-dan">
+        <a href="index.html">Trang chủ</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <a href="giohang.html">Giỏ hàng</a>
+        <i class="fa-solid fa-chevron-right"></i>
+        <span>Thanh toán</span>
+    </div>
+
+
+    <!-- NOI DUNG THANH TOAN -->
+    <main class="khung-thanh-toan">
+
+        <div class="tieu-de-thanh-toan">
+            <span class="nhan-nho">ORDER CHECKOUT</span>
+            <h2>Thông tin thanh toán</h2>
+            <p>Vui lòng cung cấp thông tin chính xác để nhân viên Mazda liên hệ xác nhận đơn hàng.</p>
+        </div>
+
+
+        <form class="bo-cuc-thanh-toan" action="#" method="post">
+
+            <!-- COT TRAI -->
+            <div class="cot-thong-tin">
+
+                <!-- THONG TIN KHACH HANG -->
+                <section class="khung-thong-tin">
+
+                    <div class="tieu-de-muc">
+                        <div class="bieu-tuong">
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+
+                        <div>
+                            <h3>Thông tin khách hàng</h3>
+                            <p>Thông tin liên hệ của bạn</p>
+                        </div>
+                    </div>
+
+
+                    <div class="luoi-input">
+
+                        <div class="nhom-input">
+                            <label for="hoten">Họ và tên <span>*</span></label>
+                            <input type="text"
+                                id="hoten"
+                                name="hoten"
+                                placeholder="Nhập họ và tên của bạn"
+                                autocomplete="name"
+                                required>
+                        </div>
+
+
+                        <div class="nhom-input">
+                            <label for="sdt">Số điện thoại <span>*</span></label>
+                            <input type="tel"
+                                id="sdt"
+                                name="sdt"
+                                placeholder="Ví dụ: 0901234567"
+                                autocomplete="tel"
+                                required>
+                        </div>
+
+
+                        <div class="nhom-input">
+                            <label for="email">Email <span>*</span></label>
+                            <input type="email"
+                                id="email"
+                                name="email"
+                                placeholder="example@gmail.com"
+                                autocomplete="email"
+                                required>
+                        </div>
+
+
+                        <div class="nhom-input">
+                            <label for="tinh">Tỉnh / Thành phố <span>*</span></label>
+                            <select id="tinh" name="tinh" required>
+                                <option value="">Chọn tỉnh / thành phố</option>
+                                <option>TP. Hồ Chí Minh</option>
+                                <option>Hà Nội</option>
+                                <option>Đà Nẵng</option>
+                                <option>Cần Thơ</option>
+                                <option>Hải Phòng</option>
+                                <option>Tỉnh / Thành phố khác</option>
+                            </select>
+                        </div>
+
+
+                        <div class="nhom-input full-width">
+                            <label for="diachi">Địa chỉ <span>*</span></label>
+                            <input type="text"
+                                id="diachi"
+                                name="diachi"
+                                placeholder="Số nhà, tên đường, phường / xã..."
+                                autocomplete="street-address"
+                                required>
+                        </div>
+
+
+                        <div class="nhom-input full-width">
+                            <label for="ghichu">Ghi chú đơn hàng</label>
+                            <textarea id="ghichu"
+                                name="ghichu"
+                                rows="4"
+                                placeholder="Yêu cầu thêm về xe, thời gian tư vấn hoặc lái thử..."></textarea>
+                        </div>
+
+                    </div>
+                </section>
+
+
+                <!-- PHUONG THUC THANH TOAN -->
+                <section class="khung-thong-tin">
+
+                    <div class="tieu-de-muc">
+                        <div class="bieu-tuong">
+                            <i class="fa-regular fa-credit-card"></i>
+                        </div>
+
+                        <div>
+                            <h3>Phương thức thanh toán</h3>
+                            <p>Lựa chọn phương thức phù hợp</p>
+                        </div>
+                    </div>
+
+
+                    <div class="lua-chon-thanh-toan">
+
+                        <label class="phuong-thuc">
+                            <input type="radio"
+                                name="thanhtoan"
+                                value="taidaily"
+                                checked>
+
+                            <div class="noi-dung-phuong-thuc">
+                                <div class="icon-thanh-toan">
+                                    <i class="fa-solid fa-building"></i>
+                                </div>
+
+                                <div>
+                                    <strong>Thanh toán tại đại lý</strong>
+                                    <p>Thanh toán trực tiếp sau khi được nhân viên xác nhận.</p>
+                                </div>
+                            </div>
+                        </label>
+
+
+                        <label class="phuong-thuc">
+                            <input type="radio"
+                                name="thanhtoan"
+                                value="chuyenkhoan">
+
+                            <div class="noi-dung-phuong-thuc">
+                                <div class="icon-thanh-toan">
+                                    <i class="fa-solid fa-building-columns"></i>
+                                </div>
+
+                                <div>
+                                    <strong>Chuyển khoản ngân hàng</strong>
+                                    <p>Nhân viên sẽ cung cấp thông tin chuyển khoản sau khi xác nhận.</p>
+                                </div>
+                            </div>
+                        </label>
+
+                    </div>
+
+                    <div class="luu-y-thanh-toan">
+                        <i class="fa-solid fa-circle-info"></i>
+                        <p>
+                            Đây là yêu cầu đặt mua / tư vấn xe. Nhân viên sẽ liên hệ
+                            xác nhận thông tin và hướng dẫn các bước thanh toán tiếp theo.
+                        </p>
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- COT PHẢI: DON HANG -->
+            <aside class="cot-don-hang">
+
+                <div class="khung-don-hang">
+
+                    <div class="tieu-de-don-hang">
+                        <h3>Đơn hàng của bạn</h3>
+                        <span>01 sản phẩm</span>
+                    </div>
+
+
+                    <!-- SAN PHAM -->
+                    <div class="san-pham-thanh-toan">
+
+                        <div class="anh-san-pham">
+                            <img src="hinh/cars/mazda cx-8.jpg"
+                                alt="Mazda CX-8">
+                        </div>
+
+                        <div class="thong-tin-san-pham">
+                            <span>MAZDA SUV</span>
+                            <h4>MAZDA CX-8</h4>
+                            <p>Số lượng: 1</p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CHI TIET GIA -->
+                    <div class="chi-tiet-gia">
+
+                        <div class="dong-gia">
+                            <span>Sản phẩm</span>
+                            <strong>Mazda CX-8</strong>
+                        </div>
+
+                        <div class="dong-gia">
+                            <span>Số lượng</span>
+                            <strong>01</strong>
+                        </div>
+
+                        <div class="dong-gia">
+                            <span>Giá xe</span>
+                            <strong>Liên hệ</strong>
+                        </div>
+
+                        <div class="dong-gia">
+                            <span>Phí tư vấn</span>
+                            <strong>Miễn phí</strong>
+                        </div>
+
+                    </div>
+
+
+                    <!-- TONG TIEN -->
+                    <div class="tong-tien">
+                        <div>
+                            <span>Tổng thanh toán</span>
+                            <p>Giá chính thức sẽ được nhân viên xác nhận.</p>
+                        </div>
+
+                        <strong>Liên hệ</strong>
+                    </div>
+
+
+                    <!-- CAM KET -->
+                    <div class="cam-ket">
+                        <div>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <span>Thông tin được bảo mật</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-headset"></i>
+                            <span>Hỗ trợ tư vấn khách hàng</span>
+                        </div>
+
+                        <div>
+                            <i class="fa-solid fa-car"></i>
+                            <span>Hỗ trợ đăng ký lái thử</span>
+                        </div>
+                    </div>
+
+
+                    <!-- XAC NHAN -->
+                    <label class="dong-y">
+                        <input type="checkbox" name="dongy" required>
+
+                        <span>
+                            Tôi xác nhận thông tin đã cung cấp là chính xác
+                            và đồng ý với các điều khoản của website.
+                            <span class="dau-sao">*</span>
+                        </span>
+                    </label>
+
+
+                    <button type="submit" class="nut-hoan-tat">
+                        XÁC NHẬN ĐẶT HÀNG
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+
+                    <a href="giohang.html" class="quay-lai">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Quay lại giỏ hàng
+                    </a>
+
+                </div>
+
+            </aside>
+
+        </form>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <!-- You can reuse your existing website footer here -->
+
+
+</body>
+</html>

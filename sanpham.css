@@ -1,0 +1,459 @@
+
+/* ==============================
+   BANNER
+================================= */
+
+.dau-trang {
+    position: relative;
+    width: 100%;
+    height: 380px;
+    overflow: hidden;
+}
+
+.dau-trang img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* LOP PHU TOI BANNER */
+.dau-trang::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.65),
+        rgba(0, 0, 0, 0.05)
+    );
+}
+
+.chu-banner {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+    z-index: 1;
+}
+
+.chu-banner span {
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.chu-banner h1 {
+    font-size: 38px;
+    margin: 15px 0;
+    letter-spacing: 1px;
+}
+
+.chu-banner p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   NOI DUNG CHINH
+================================= */
+
+.noidung {
+    width: 90%;
+    max-width: 1400px;
+    margin: 50px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+}
+
+
+/* ==============================
+   DANH MUC
+================================= */
+
+.danhmuc {
+    width: 230px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    padding: 22px;
+    background-color: white;
+}
+
+.danhmuc h3 {
+    font-size: 16px;
+    padding-bottom: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.danhmuc > a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    font-size: 13px;
+    padding: 13px 10px;
+    border-bottom: 1px solid #f1f1f1;
+    transition: 0.3s;
+}
+
+.danhmuc > a:hover,
+.danhmuc > a.dangchon {
+    color: #9b1c31;
+    background-color: #faf4f5;
+    padding-left: 16px;
+}
+
+
+/* ==============================
+   KHUNG HO TRO
+================================= */
+
+.hotro {
+    margin-top: 30px;
+    padding: 18px;
+    background-color: #f7f7f7;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.hotro i {
+    font-size: 25px;
+    color: #9b1c31;
+    margin-bottom: 12px;
+}
+
+.hotro h4 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.hotro p {
+    font-size: 11px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.hotro a {
+    display: block;
+    padding: 10px;
+    background-color: #9b1c31;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hotro a:hover {
+    background-color: #741426;
+}
+
+
+/* ==============================
+   KHU VUC SAN PHAM
+================================= */
+
+.phai {
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* ==============================
+   TIEU DE
+================================= */
+
+.tieude {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.phude {
+    font-size: 11px;
+    color: #9b1c31;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.tieude h2 {
+    font-size: 25px;
+    margin: 10px 0;
+    color: #222;
+}
+
+.tieude p {
+    font-size: 13px;
+    color: #888;
+}
+
+.soluong {
+    font-size: 12px;
+    color: #777;
+}
+
+
+/* ==============================
+   LUOI SAN PHAM
+================================= */
+
+.vungsp {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 35px 20px;
+}
+
+
+/* ==============================
+   THE SAN PHAM
+================================= */
+
+.sanpham {
+    border: 1px solid #e5e5e5;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: white;
+    transition: 0.3s;
+}
+
+.sanpham:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ==============================
+   HINH XE
+================================= */
+
+.anhxe {
+    position: relative;
+    height: 150px;
+    background-color: white;
+    overflow: hidden;
+}
+
+.anhxe img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.4s;
+}
+
+.sanpham:hover .anhxe img {
+    transform: scale(1.05);
+}
+
+
+/* ==============================
+   NHAN DANH MUC XE
+================================= */
+
+.nhanxe {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 7px 12px;
+    background-color: white;
+    color: #9b1c31;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+
+/* ==============================
+   THONG TIN XE
+================================= */
+
+.thongtin {
+    padding: 15px;
+}
+
+.dongxe {
+    font-size: 10px;
+    color: #999;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.thongtin h3 {
+    font-size: 16px;
+    margin: 5px 0 10px;
+    color: #222;
+}
+
+.thongtin p {
+    min-height: 38px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #777;
+}
+
+
+/* ==============================
+   GIA BAN
+================================= */
+
+.giaban {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 17px 0;
+    margin-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.giaban span {
+    font-size: 11px;
+    color: #888;
+}
+
+.giaban strong {
+    font-size: 12px;
+    color: #9b1c31;
+}
+
+
+/* ==============================
+   NUT XEM XE
+================================= */
+
+.nutxem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 15px;
+    background-color: #292929;
+    color: white;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    transition: 0.3s;
+}
+
+.nutxem:hover {
+    background-color: #9b1c31;
+}
+
+
+/* ==============================
+   TABLET
+================================= */
+
+@media (max-width: 1100px) {
+
+    .noidung {
+        width: 94%;
+        gap: 20px;
+    }
+
+    .danhmuc {
+        width: 190px;
+    }
+
+    .vungsp {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px 15px;
+    }
+
+    .anhxe {
+        height: 150px;
+    }
+}
+
+
+/* ==============================
+   DI DONG
+================================= */
+
+@media (max-width: 750px) {
+
+    .dau-trang {
+        height: 260px;
+    }
+
+    .chu-banner {
+        left: 6%;
+        right: 6%;
+    }
+
+    .chu-banner h1 {
+        font-size: 25px;
+    }
+
+    .chu-banner p {
+        font-size: 12px;
+    }
+
+    .noidung {
+        width: 90%;
+        flex-direction: column;
+        margin: 30px auto;
+    }
+
+    .danhmuc {
+        width: 100%;
+        align-self: stretch;
+    }
+
+    .hotro {
+        display: none;
+    }
+
+    .phai {
+        width: 100%;
+    }
+
+    .vungsp {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+
+    .anhxe {
+        height: 130px;
+    }
+
+    .tieude h2 {
+        font-size: 20px;
+    }
+
+    .soluong {
+        display: none;
+    }
+}
+
+
+/* ==============================
+   DIEN THOAI NHO
+================================= */
+
+@media (max-width: 450px) {
+
+    .vungsp {
+        grid-template-columns: 1fr;
+    }
+
+    .anhxe {
+        height: 180px;
+    }
+
+    .thongtin {
+        padding: 15px;
+    }
+
+    .chu-banner h1 {
+        font-size: 22px;
+    }
+}

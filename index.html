@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="head_foot.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="banner.css">
+    <link rel="stylesheet" href="car_gallery.css">
+    <link rel="stylesheet" href="category.css">
+    <link rel="stylesheet" href="list.css">
+    <!-- ICON -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <!-- phần đầu trang web -->
+     <header class="boxhead">
+        <div class="logo">
+            <a href="index.html">
+                <img src="hinh/logo.png" alt="Mazda Logo">
+            </a>
+        </div>
+        <div class="nav-container">
+            <div class="top-nav">
+                <a href="mamailto:contact@mazda.comlt"> <i class="fa-solid fa-envelope"></i> Liên hệ </a>
+                <a href="#"> <i class="fa-solid fa-globe"></i> VN</a>
+                <a href="dangnhap.html"><i class="fa-solid fa-user"> </i>Đăng nhập</a>
+            </div>
+
+        <!-- navigation links -->
+            <nav><a href="">Tin tức</a>
+            <a href="">Dịch vụ</a>
+            <a href="sanpham.html">Sản phẩm</a>
+            <a href="giohang.html">Mua xe</a>
+            <a href="#"><i class="fa-brands fa-sistrix"></i></a>
+        </nav>
+        </div>
+     </header>
+     <!-- hết phần đầu trang web -->
+     <!-- banner -->
+        <div class="banner">
+                <!-- nut doi banner-->
+                    <input type="radio" name="banner" id="pick1" checked>
+                    <input type="radio" name="banner" id="pick2">
+                    <input type="radio" name="banner" id="pick3">
+                    <input type="radio" name="banner" id="pick4">
+           
+            <div class="slide" id="slide1">
+                <img src="hinh/banner1.png">
+                <label for="pick4" class="prev">&#10094;</label>
+                <label for="pick2" class="next">&#10095;</label>
+            </div>
+
+            <div class="slide" id="slide2">
+                <img src="hinh/banner2.jpg">
+                  <label for="pick1" class="prev">&#10094;</label>
+                  <label for="pick3" class="next">&#10095;</label>
+            </div>
+
+            <div class="slide" id="slide3">
+                <img src="hinh/banner3.jpg">
+                <label for="pick2" class="prev">&#10094;</label>
+                <label for="pick4" class="next">&#10095;</label>
+            </div>
+
+            <div class="slide" id="slide4">
+                <img src="hinh/banner4.jpg">
+                   <a href="#slide3" class="prev">&#10094;</a>
+                <label for="pick3" class="prev">&#10094;</label>
+                <label for="pick1" class="next">&#10095;</label>
+            </div>
+
+            <!-- dots -->
+             <div class="navigation">
+                <label for="pick1"></label>
+                <label for="pick2"></label>
+                <label for="pick3"></label>
+                <label for="pick4"></label>
+            </div>
+        </div>
+
+        <!-- het phan banner-->
+
+        <!-- phan chon xe-->
+        <section class="car-gallery">
+             <div class="gallery-heading">
+                <h1>KHÁCH HÀNG ƯA CHUỘNG</h1>
+            </div>
+            <div class="gallery-item">
+                <img src="hinh/cars/mazda_newcx-3_2025_92.jpeg" alt="Mazda CX-3">
+                <div class="gallery-info">
+                    <h2>MAZDA CX-3</h2>
+                    <p>Thiết kế năng động - Khơi nguồn cảm hứng</p>
+                </div>
+                <div class="gallery-buttons">
+                    <a href="#" class="btn-buy"> Mua ngay</a>
+                    <a href="#" class="btn-discover">Khám phá</a>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <img src="hinh/cars/mazda cx-90.jpg" alt="Mazda CX-90">
+                 <div class="gallery-info">
+                    <h2>MAZDA CX-90</h2>
+                    <p>Biểu tượng mới - Tinh hoa đẳng cấp</p>
+                </div>
+                <div class="gallery-buttons">
+                <a href="#" class="btn-buy"> Mua ngay</a>
+                <a href="#" class="btn-discover">Khám phá</a>
+                </div>
+            </div>
+             <div class="gallery-item">
+                <img src="hinh/cars/mazda cx-8.jpg" alt="Mazda CX-8">
+                <div class="gallery-info">
+                    <h2>MAZDA CX-8</h2>
+                    <p>Khẳng định đẳng cấp</p>
+                </div>
+                <div class="gallery-buttons">
+                <a href="#" class="btn-buy"> Mua ngay</a>
+                <a href="#" class="btn-discover">Khám phá</a>
+            </div>
+            </div>
+              <div class="gallery-item">
+                <img src="hinh/cars/mazda mx5.jpg" alt="Mazda MX-5">
+                <div class="gallery-info">
+                    <h2>MAZDA MX-5</h2>
+                    <p>Huyền thoại thể thao mui trần</p>
+                </div>
+                <div class="gallery-buttons">
+                <a href="#" class="btn-buy"> Mua ngay</a>
+                <a href="#" class="btn-discover">Khám phá</a>
+            </div>
+            </div>
+        </section>
+  
+        <!-- CAC DONG XE -->
+            <section class="category">
+
+                <div class="category-heading">
+                    <h1>Các dòng xe Mazda</h1>
+                </div>
+
+                <div class="category-container">
+
+                    <!-- SUV -->
+                    <div class="category-item">
+                        <img src="hinh/category/Mazda cx-5.jpg" alt="SUV">
+
+                        <div class="category-buttons">
+                            <a href="#" class="btn-check">SUV</a>
+                        </div>
+                    </div>
+
+                    <!-- SEDAN -->
+                    <div class="category-item">
+                        <img src="hinh/category/sedan mazda2.jpg" alt="Sedan">
+
+                        <div class="category-buttons">
+                            <a href="#" class="btn-check">Sedan</a>
+                        </div>
+                    </div>
+
+                    <!-- HATCHBACK -->
+                    <div class="category-item">
+                        <img src="hinh/category/hatchback mazda3 sport.jpg" alt="Hatchback">
+
+                        <div class="category-buttons">
+                            <a href="#" class="btn-check">Hatchback</a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+            
+            <!-- Danh muc lien quan -->
+             <section class="list">
+                <div class="list-heading">
+                        <h1>Các dịch vụ liên quan</h1>
+                        <p> Nâng cao trải nghiệm sở hữu của bạn</p>
+                </div>
+                <div class="list-container">
+
+                    <div class="list-item">
+                        <a href="#">
+                            <img src="hinh/list/bao duong.png" alt="bao duong">
+                              <span class="image-text">BẢO DƯỠNG</span>
+                        </a>
+                    </div>
+
+                    <div class="list-item">
+                        <a href="#">
+                            <img src="hinh/list/sua chua.png" alt="sua chua">
+                              <span class="image-text">SỬA CHỮA</span>
+                        </a>
+                    </div>
+
+                    <div class="list-item">
+                        <a href="#">
+                            <img src="hinh/list/cham soc xe.jpg" alt="cham soc">
+                              <span class="image-text">CHĂM SÓC</span>
+                        </a>
+
+                    </div>
+                        <div class="list-item">
+                        <a href="#">
+                            <img src="hinh/list/bao hanh.png" alt="bao hanh">
+                              <span class="image-text">BẢO HÀNH</span>
+                        </a>
+                    </div>
+
+                </div>
+             </section>
+
+               <!--footer-->
+                <footer class="site-footer">
+                    <div class="footer-container">
+                            <!-- BRAND -->
+                    <div class="footer-brand">
+                        <img src="hinh/NO_BACKGROUND-removebg-preview.png" alt="Mazda Logo">
+                        <p>Khơi nguồn cảm hứng trên mọi hành trình.</p>
+                    </div>
+                
+                    <!-- chinh sach-->
+                    <div class="footer-links">
+                        <h3> DỊCH VỤ</h3>
+                        <a href="#"> Chính sách bảo hành</a>
+                        <a href="#"> Chính sách bảo mật</a>
+                        <a href="#">Điều khoản sử dụng</a>
+                        <a href="#">Câu hỏi thường gặp</a>
+                    </div>
+                    <!-- san pham-->
+                     <div class="footer-links">
+                        <h3> SẢN PHẨM</h3>
+                        <a href="#"> Mazda CX-3</a>
+                        <a href="#"> Mazda CX-90</a>
+                        <a href="#">Mazda CX-8</a>
+                        <a href="#">Mazda MX-5</a>
+                     </div>
+                    <!-- CONTACT -->
+                    <div class="footer-contact">
+                        <h3>LIÊN HỆ</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> TP. Hồ Chí Minh, Việt Nam</p>
+                        <p><i class="fa-solid fa-phone"></i> 1900 545 591</p>
+                        <p><i class="fa-solid fa-envelope"></i> contact@mazda.com</p>
+
+                        <div class="social-links">
+                            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+            </footer>
+</body>
+</html>

@@ -1,0 +1,658 @@
+
+/* ==============================
+   CAI DAT CHUNG
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f8f8;
+    color: #292929;
+}
+
+
+/* ==============================
+   BANNER
+================================= */
+
+.dau-trang-thanh-toan {
+    position: relative;
+    height: 230px;
+    background: url("hinh/banner2.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.nen-toi {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.chu-dau-trang {
+    position: relative;
+    z-index: 1;
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+    color: white;
+}
+
+.chu-dau-trang span {
+    font-size: 11px;
+    letter-spacing: 4px;
+    font-weight: bold;
+}
+
+.chu-dau-trang h1 {
+    font-size: 34px;
+    margin: 12px 0;
+}
+
+.chu-dau-trang p {
+    font-size: 13px;
+    color: #ddd;
+}
+
+
+/* ==============================
+   DUONG DAN
+================================= */
+
+.duong-dan {
+    width: 90%;
+    max-width: 1400px;
+    margin: 25px auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 11px;
+}
+
+.duong-dan a {
+    text-decoration: none;
+    color: #888;
+    transition: 0.3s;
+}
+
+.duong-dan a:hover {
+    color: #9b1c31;
+}
+
+.duong-dan i {
+    font-size: 9px;
+    color: #aaa;
+}
+
+.duong-dan span {
+    color: #9b1c31;
+    font-weight: bold;
+}
+
+
+/* ==============================
+   KHUNG THANH TOAN
+================================= */
+
+.khung-thanh-toan {
+    width: 90%;
+    max-width: 1400px;
+    margin: 40px auto 80px;
+}
+
+.tieu-de-thanh-toan {
+    margin-bottom: 30px;
+}
+
+.nhan-nho {
+    font-size: 11px;
+    color: #9b1c31;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.tieu-de-thanh-toan h2 {
+    font-size: 27px;
+    margin: 12px 0;
+}
+
+.tieu-de-thanh-toan p {
+    font-size: 13px;
+    color: #888;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   BO CUC 2 COT
+================================= */
+
+.bo-cuc-thanh-toan {
+    display: grid;
+    grid-template-columns: minmax(0, 1.7fr) minmax(320px, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+.cot-thong-tin {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.cot-don-hang {
+    position: sticky;
+    top: 25px;
+}
+
+
+/* ==============================
+   KHUNG THONG TIN
+================================= */
+
+.khung-thong-tin {
+    padding: 28px;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+}
+
+.tieu-de-muc {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #eee;
+}
+
+.bieu-tuong {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #faf1f3;
+    color: #9b1c31;
+    border-radius: 50%;
+    font-size: 17px;
+}
+
+.tieu-de-muc h3 {
+    font-size: 16px;
+    margin-bottom: 6px;
+}
+
+.tieu-de-muc p {
+    font-size: 11px;
+    color: #999;
+}
+
+
+/* ==============================
+   FORM INPUT
+================================= */
+
+.luoi-input {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 18px;
+}
+
+.nhom-input {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.nhom-input label {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.nhom-input label span {
+    color: #9b1c31;
+}
+
+.nhom-input input,
+.nhom-input select,
+.nhom-input textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    background-color: white;
+    font-family: inherit;
+    font-size: 12px;
+    color: #333;
+    transition: 0.3s;
+}
+
+.nhom-input input:focus,
+.nhom-input select:focus,
+.nhom-input textarea:focus {
+    border-color: #9b1c31;
+    box-shadow: 0 0 0 3px rgba(155, 28, 49, 0.08);
+}
+
+.nhom-input input::placeholder,
+.nhom-input textarea::placeholder {
+    color: #aaa;
+}
+
+.nhom-input textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+
+/* ==============================
+   PHUONG THUC THANH TOAN
+================================= */
+
+.lua-chon-thanh-toan {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.phuong-thuc {
+    display: block;
+    cursor: pointer;
+}
+
+.phuong-thuc input {
+    display: none;
+}
+
+.noi-dung-phuong-thuc {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.phuong-thuc input:checked + .noi-dung-phuong-thuc {
+    border-color: #9b1c31;
+    background-color: #fffafb;
+}
+
+.icon-thanh-toan {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5;
+    color: #9b1c31;
+    border-radius: 5px;
+    font-size: 17px;
+}
+
+.noi-dung-phuong-thuc strong {
+    font-size: 12px;
+}
+
+.noi-dung-phuong-thuc p {
+    font-size: 11px;
+    color: #888;
+    margin-top: 6px;
+    line-height: 1.6;
+}
+
+.luu-y-thanh-toan {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #f8f8f8;
+    color: #777;
+    border-radius: 4px;
+}
+
+.luu-y-thanh-toan i {
+    color: #9b1c31;
+    margin-top: 2px;
+}
+
+.luu-y-thanh-toan p {
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   DON HANG
+================================= */
+
+.khung-don-hang {
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+}
+
+.tieu-de-don-hang {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.tieu-de-don-hang h3 {
+    font-size: 16px;
+}
+
+.tieu-de-don-hang span {
+    font-size: 10px;
+    color: #999;
+}
+
+
+/* ==============================
+   SAN PHAM THANH TOAN
+================================= */
+
+.san-pham-thanh-toan {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.anh-san-pham {
+    width: 105px;
+    height: 75px;
+    flex-shrink: 0;
+    background-color: #f7f7f7;
+}
+
+.anh-san-pham img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.thong-tin-san-pham span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #9b1c31;
+    font-weight: bold;
+}
+
+.thong-tin-san-pham h4 {
+    font-size: 14px;
+    margin: 7px 0;
+}
+
+.thong-tin-san-pham p {
+    font-size: 11px;
+    color: #888;
+}
+
+
+/* ==============================
+   CHI TIET GIA
+================================= */
+
+.chi-tiet-gia {
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.dong-gia {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.dong-gia:last-child {
+    margin-bottom: 0;
+}
+
+.dong-gia span {
+    font-size: 11px;
+    color: #888;
+}
+
+.dong-gia strong {
+    font-size: 11px;
+    text-align: right;
+}
+
+
+/* ==============================
+   TONG TIEN
+================================= */
+
+.tong-tien {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 22px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.tong-tien span {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tong-tien p {
+    font-size: 10px;
+    color: #999;
+    margin-top: 7px;
+    line-height: 1.5;
+}
+
+.tong-tien strong {
+    font-size: 17px;
+    color: #9b1c31;
+    white-space: nowrap;
+}
+
+
+/* ==============================
+   CAM KET
+================================= */
+
+.cam-ket {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+    padding: 20px 0;
+}
+
+.cam-ket div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cam-ket i {
+    color: #9b1c31;
+    font-size: 13px;
+}
+
+.cam-ket span {
+    font-size: 10px;
+    color: #777;
+}
+
+
+/* ==============================
+   DONG Y DIEU KHOAN
+================================= */
+
+.dong-y {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 5px 0 20px;
+    cursor: pointer;
+}
+
+.dong-y input {
+    margin-top: 3px;
+    accent-color: #9b1c31;
+}
+
+.dong-y span {
+    font-size: 10px;
+    line-height: 1.7;
+    color: #777;
+}
+
+.dau-sao {
+    color: #9b1c31 !important;
+}
+
+
+/* ==============================
+   NUT HOAN TAT
+================================= */
+
+.nut-hoan-tat {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    background-color: #292929;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.nut-hoan-tat:hover {
+    background-color: #9b1c31;
+}
+
+.nut-hoan-tat i {
+    font-size: 13px;
+}
+
+.quay-lai {
+    display: block;
+    margin-top: 18px;
+    text-align: center;
+    text-decoration: none;
+    color: #777;
+    font-size: 11px;
+    transition: 0.3s;
+}
+
+.quay-lai:hover {
+    color: #9b1c31;
+}
+
+.quay-lai i {
+    margin-right: 6px;
+}
+
+
+/* ==============================
+   TABLET
+================================= */
+
+@media (max-width: 950px) {
+
+    .bo-cuc-thanh-toan {
+        grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr);
+        gap: 18px;
+    }
+
+    .khung-thong-tin,
+    .khung-don-hang {
+        padding: 20px;
+    }
+}
+
+
+/* ==============================
+   DI DONG
+================================= */
+
+@media (max-width: 750px) {
+
+    .dau-trang-thanh-toan {
+        height: 190px;
+    }
+
+    .chu-dau-trang h1 {
+        font-size: 26px;
+    }
+
+    .khung-thanh-toan,
+    .duong-dan {
+        width: 92%;
+    }
+
+    .bo-cuc-thanh-toan {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-don-hang {
+        position: static;
+    }
+
+    .tieu-de-thanh-toan h2 {
+        font-size: 22px;
+    }
+}
+
+
+/* ==============================
+   DIEN THOAI NHO
+================================= */
+
+@media (max-width: 480px) {
+
+    .luoi-input {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .khung-thong-tin,
+    .khung-don-hang {
+        padding: 17px;
+    }
+
+    .duong-dan {
+        font-size: 10px;
+    }
+
+    .chu-dau-trang h1 {
+        font-size: 23px;
+    }
+
+    .tong-tien strong {
+        font-size: 14px;
+    }
+}

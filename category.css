@@ -1,0 +1,79 @@
+/* CAC DONG XE */
+.category {
+    background-color: rgb(11, 11, 48);
+    width: 100%;
+    height: 1000px;
+    margin-bottom: 100px;
+}
+
+.category-heading {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.category-heading h1 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 35px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: white;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 200px;
+    padding: 100px 50px 150px;
+}
+
+/* IMAGE CONTAINER */
+.category-item {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+}
+
+.category-item img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.category-buttons {
+    position: static;
+    transform: none;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+
+
+.category-buttons a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    padding: 8px 0;
+    font-weight: 600;
+    font-size: 21px;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* gach duoi khi hover*/
+.category-buttons a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #c41230;
+    bottom: 0;
+    left: 0;
+    transition: width 0.3s ease;
+}
+
+.category-buttons a:hover::after {
+    width: 100%;
+}
