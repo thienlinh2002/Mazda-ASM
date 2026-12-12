@@ -1,7 +1,7 @@
 
-/* ==============================
+/* 
    CAI DAT CHUNG
-================================= */
+*/
 
 * {
     margin: 0;
@@ -16,9 +16,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    BANNER
-================================= */
+*/
 
 .dau-trang-thanh-toan {
     position: relative;
@@ -60,9 +60,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    DUONG DAN
-================================= */
+ */
 
 .duong-dan {
     width: 90%;
@@ -95,9 +95,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    KHUNG THANH TOAN
-================================= */
+*/
 
 .khung-thanh-toan {
     width: 90%;
@@ -128,9 +128,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    BO CUC 2 COT
-================================= */
+ */
 
 .bo-cuc-thanh-toan {
     display: grid;
@@ -151,9 +151,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    KHUNG THONG TIN
-================================= */
+*/
 
 .khung-thong-tin {
     padding: 28px;
@@ -194,9 +194,9 @@ body {
 }
 
 
-/* ==============================
-   FORM INPUT
-================================= */
+/* 
+  INPUT
+ */
 
 .luoi-input {
     display: grid;
@@ -256,9 +256,9 @@ body {
 }
 
 
-/* ==============================
+/* 
    PHUONG THUC THANH TOAN
-================================= */
+ */
 
 .lua-chon-thanh-toan {
     display: flex;
@@ -574,85 +574,5 @@ body {
 }
 
 
-/* ==============================
-   TABLET
-================================= */
-
-@media (max-width: 950px) {
-
-    .bo-cuc-thanh-toan {
-        grid-template-columns: minmax(0, 1.4fr) minmax(280px, 1fr);
-        gap: 18px;
-    }
-
-    .khung-thong-tin,
-    .khung-don-hang {
-        padding: 20px;
-    }
-}
 
 
-/* ==============================
-   DI DONG
-================================= */
-
-@media (max-width: 750px) {
-
-    .dau-trang-thanh-toan {
-        height: 190px;
-    }
-
-    .chu-dau-trang h1 {
-        font-size: 26px;
-    }
-
-    .khung-thanh-toan,
-    .duong-dan {
-        width: 92%;
-    }
-
-    .bo-cuc-thanh-toan {
-        grid-template-columns: 1fr;
-    }
-
-    .cot-don-hang {
-        position: static;
-    }
-
-    .tieu-de-thanh-toan h2 {
-        font-size: 22px;
-    }
-}
-
-
-/* ==============================
-   DIEN THOAI NHO
-================================= */
-
-@media (max-width: 480px) {
-
-    .luoi-input {
-        grid-template-columns: 1fr;
-    }
-
-    .full-width {
-        grid-column: auto;
-    }
-
-    .khung-thong-tin,
-    .khung-don-hang {
-        padding: 17px;
-    }
-
-    .duong-dan {
-        font-size: 10px;
-    }
-
-    .chu-dau-trang h1 {
-        font-size: 23px;
-    }
-
-    .tong-tien strong {
-        font-size: 14px;
-    }
-}

@@ -1,7 +1,7 @@
 
-/* ==============================
+/* 
    BANNER
-================================= */
+*/
 
 .dau-trang {
     position: relative;
@@ -17,17 +17,7 @@
     object-fit: cover;
 }
 
-/* LOP PHU TOI BANNER */
-.dau-trang::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        90deg,
-        rgba(0, 0, 0, 0.65),
-        rgba(0, 0, 0, 0.05)
-    );
-}
+
 
 .chu-banner {
     position: absolute;

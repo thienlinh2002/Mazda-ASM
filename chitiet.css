@@ -1,18 +1,4 @@
 
-/* =========================================
-   1. CAI DAT CHUNG
-========================================= */
-
-:root {
-    --main-color: #9b1c31;
-    --main-hover: #741426;
-    --text-color: #292929;
-    --text-light: #777;
-    --border-color: #e8e8e8;
-    --background-light: #f7f7f7;
-    --white: #fff;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -25,19 +11,14 @@ html {
 
 body {
     font-family: 'Montserrat', sans-serif;
-    color: var(--text-color);
-    background: var(--white);
+    color: #292929;
+    background: #fff;
     line-height: 1.6;
 }
 
 a {
     text-decoration: none;
 }
-
-
-/* =========================================
-   2. DUONG DAN
-========================================= */
 
 .duong-dan {
     width: 90%;
@@ -56,7 +37,7 @@ a {
 }
 
 .duong-dan a:hover {
-    color: var(--main-color);
+    color: #9b1c31;
 }
 
 .duong-dan i {
@@ -65,14 +46,9 @@ a {
 }
 
 .duong-dan span {
-    color: var(--main-color);
+    color: #9b1c31;
     font-weight: 600;
 }
-
-
-/* =========================================
-   3. KHU VUC CHI TIET SAN PHAM
-========================================= */
 
 .chi-tiet-xe {
     width: 90%;
@@ -86,11 +62,6 @@ a {
     align-items: center;
     gap: 65px;
 }
-
-
-/* =========================================
-   4. HINH ANH XE
-========================================= */
 
 .hinh-chinh {
     position: relative;
@@ -121,17 +92,12 @@ a {
     left: 22px;
     z-index: 1;
     padding: 8px 15px;
-    background: var(--white);
-    color: var(--main-color);
+    background: #fff;
+    color: #9b1c31;
     font-size: 10px;
     font-weight: 700;
     letter-spacing: 2px;
 }
-
-
-/* =========================================
-   5. THONG TIN SAN PHAM
-========================================= */
 
 .thong-tin-chinh {
     width: 100%;
@@ -139,7 +105,7 @@ a {
 
 .phu-de {
     display: inline-block;
-    color: var(--main-color);
+    color: #9b1c31;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 3px;
@@ -154,15 +120,10 @@ a {
 }
 
 .mo-ta {
-    color: var(--text-light);
+    color: #777;
     font-size: 13px;
     line-height: 2;
 }
-
-
-/* =========================================
-   6. GIA XE
-========================================= */
 
 .gia-xe {
     display: flex;
@@ -170,8 +131,8 @@ a {
     gap: 5px;
     margin-top: 28px;
     padding: 20px 22px;
-    background: var(--background-light);
-    border-left: 3px solid var(--main-color);
+    background: #f7f7f7;
+    border-left: 3px solid #9b1c31;
 }
 
 .gia-xe span {
@@ -182,7 +143,7 @@ a {
 }
 
 .gia-xe strong {
-    color: var(--main-color);
+    color: #9b1c31;
     font-size: 21px;
     font-weight: 700;
 }
@@ -193,11 +154,6 @@ a {
     line-height: 1.7;
     margin-top: 3px;
 }
-
-
-/* =========================================
-   7. THONG SO NHANH
-========================================= */
 
 .thong-so-nhanh {
     display: grid;
@@ -222,7 +178,7 @@ a {
     flex-shrink: 0;
     border-radius: 50%;
     background: #faf1f3;
-    color: var(--main-color);
+    color: #9b1c31;
     font-size: 15px;
 }
 
@@ -238,15 +194,10 @@ a {
 }
 
 .thong-so-item strong {
-    color: var(--text-color);
+    color: #292929;
     font-size: 11px;
     font-weight: 600;
 }
-
-
-/* =========================================
-   8. CAC NUT HANH DONG
-========================================= */
 
 .nut-hanh-dong {
     display: flex;
@@ -271,31 +222,26 @@ a {
 }
 
 .nut-tu-van {
-    background: var(--main-color);
-    color: var(--white);
+    background: #9b1c31;
+    color: #fff;
 }
 
 .nut-tu-van:hover {
-    background: var(--main-hover);
+    background: #741426;
     transform: translateY(-2px);
 }
 
 .nut-quay-lai {
     border: 1px solid #ddd;
-    color: var(--text-color);
-    background: var(--white);
+    color: #292929;
+    background: #fff;
 }
 
 .nut-quay-lai:hover {
-    border-color: var(--text-color);
-    background: var(--text-color);
-    color: var(--white);
+    border-color: #292929;
+    background: #292929;
+    color: #fff;
 }
-
-
-/* =========================================
-   9. GIOI THIEU DAC DIEM
-========================================= */
 
 .gioi-thieu {
     padding: 110px 0 100px;
@@ -307,7 +253,7 @@ a {
 }
 
 .tieu-de-muc > span {
-    color: var(--main-color);
+    color: #9b1c31;
     font-size: 10px;
     letter-spacing: 3px;
     font-weight: 700;
@@ -327,11 +273,6 @@ a {
     line-height: 1.9;
 }
 
-
-/* =========================================
-   10. CAC THE UU DIEM
-========================================= */
-
 .danh-sach-uu-diem {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -340,8 +281,8 @@ a {
 
 .uu-diem {
     padding: 35px 28px;
-    border: 1px solid var(--border-color);
-    background: var(--white);
+    border: 1px solid #e8e8e8;
+    background: #fff;
     text-align: center;
     transition: all 0.3s ease;
 }
@@ -361,7 +302,7 @@ a {
     margin: 0 auto 22px;
     border-radius: 50%;
     background: #faf1f3;
-    color: var(--main-color);
+    color: #9b1c31;
     font-size: 21px;
 }
 
@@ -376,11 +317,6 @@ a {
     line-height: 1.9;
 }
 
-
-/* =========================================
-   11. LIEN HE CUOI TRANG
-========================================= */
-
 .lien-he-cuoi {
     display: flex;
     justify-content: space-between;
@@ -389,7 +325,7 @@ a {
     margin-bottom: 80px;
     padding: 45px 50px;
     background: #292929;
-    color: var(--white);
+    color: #fff;
 }
 
 .lien-he-cuoi > div > span {
@@ -415,144 +351,3 @@ a {
     flex-shrink: 0;
 }
 
-
-/* =========================================
-   12. TABLET
-========================================= */
-
-@media (max-width: 1000px) {
-
-    .khu-vuc-chinh {
-        grid-template-columns: 1fr 1fr;
-        gap: 35px;
-    }
-
-    .hinh-chinh {
-        height: 350px;
-    }
-
-    .thong-tin-chinh h1 {
-        font-size: 30px;
-    }
-
-    .gia-xe {
-        padding: 17px;
-    }
-
-    .danh-sach-uu-diem {
-        gap: 15px;
-    }
-
-    .uu-diem {
-        padding: 28px 18px;
-    }
-}
-
-
-/* =========================================
-   13. DI DONG
-========================================= */
-
-@media (max-width: 700px) {
-
-    .duong-dan {
-        width: 92%;
-        margin: 20px auto 25px;
-    }
-
-    .chi-tiet-xe {
-        width: 92%;
-    }
-
-    .khu-vuc-chinh {
-        grid-template-columns: 1fr;
-        gap: 30px;
-    }
-
-    .hinh-chinh {
-        height: 320px;
-    }
-
-    .thong-tin-chinh h1 {
-        font-size: 32px;
-    }
-
-    .gioi-thieu {
-        padding: 75px 0;
-    }
-
-    .tieu-de-muc h2 {
-        font-size: 23px;
-    }
-
-    .danh-sach-uu-diem {
-        grid-template-columns: 1fr;
-    }
-
-    .uu-diem {
-        padding: 30px 25px;
-    }
-
-    .lien-he-cuoi {
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 32px 25px;
-        margin-bottom: 45px;
-    }
-
-    .lien-he-cuoi h2 {
-        font-size: 18px;
-    }
-}
-
-
-/* =========================================
-   14. DIEN THOAI NHO
-========================================= */
-
-@media (max-width: 450px) {
-
-    .hinh-chinh {
-        height: 250px;
-    }
-
-    .thong-tin-chinh h1 {
-        font-size: 27px;
-    }
-
-    .mo-ta {
-        font-size: 12px;
-    }
-
-    .thong-so-nhanh {
-        grid-template-columns: 1fr 1fr;
-        gap: 18px 10px;
-    }
-
-    .thong-so-item {
-        gap: 8px;
-    }
-
-    .thong-so-item > i {
-        width: 34px;
-        height: 34px;
-        font-size: 13px;
-    }
-
-    .nut-hanh-dong {
-        flex-direction: column;
-    }
-
-    .nut-tu-van,
-    .nut-quay-lai {
-        width: 100%;
-    }
-
-    .tieu-de-muc h2 {
-        font-size: 20px;
-    }
-
-    .lien-he-cuoi {
-        padding: 28px 20px;
-    }
-}
